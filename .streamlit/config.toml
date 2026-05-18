@@ -1,0 +1,15 @@
+[server]
+# Disable file watching — not needed in production and avoids
+# transformers/torchvision watcher noise in the terminal.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base                = "dark"
+backgroundColor     = "#09090b"
+secondaryBackgroundColor = "#18181b"
+textColor           = "#e4e4e7"
+primaryColor        = "#7c3aed"
+font                = "sans serif"
